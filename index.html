@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Tretize Royale Logistics LTD | Global Freight & Delivery</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Tretize Royale Logistics LTD provides reliable global logistics services including ocean, air, and land transport with real-time tracking and competitive pricing." />
+    <meta property="og:title" content="Tretize Royale Logistics LTD" />
+    <meta property="og:description"
+        content="Reliable freight services worldwide: ocean, air, and land transport with real-time tracking." />
+    <meta property="og:image" content="Tretize.png" />
+    <meta property="og:type" content="website" />
+
+    <!-- Fonts & Libraries -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Your CSS -->
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- ===== Header ===== -->
+    <header class="navbar" role="banner">
+        <div class="navbar-container">
+            <div class="logo-name">
+                <img src="Tretize.png" alt="Tretize Royale Logistics Logo" class="logo" loading="lazy" />
+                <span class="company-name"><strong>Tretize Royale Logistics LTD</strong></span>
+            </div>
+            <nav class="nav-menu" role="navigation" aria-label="Main Navigation">
+                <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">☰</button>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#why-us">Why Us</a></li>
+                    <li><a href="#how-it-works">How It Works</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                    <li><a href="#testimonials">Testimonials</a></li>
+                    <li><a href="#tracking">Tracking</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ===== Hero ===== -->
+    <section id="home" class="hero-section" aria-label="Hero Section">
+        <canvas id="heroCanvas" aria-hidden="true"></canvas>
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up">
+            <h1>Reliable Global Logistics</h1>
+            <p>Delivering your goods on time, safely, and across the globe.</p>
+            <button id="trackBtn">Track Shipment</button>
+        </div>
+    </section>
+
+    <!-- Wave Divider -->
+    <svg class="wave-divider" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100" aria-hidden="true">
+        <path fill="url(#waveGradient)" fill-opacity="0.5" d="M0,32L1440,96L1440,0L0,0Z"></path>
+        <defs>
+            <linearGradient id="waveGradient" gradientTransform="rotate(90)">
+                <stop offset="0%" stop-color="#0077ff" />
+                <stop offset="100%" stop-color="#00c6ff" />
+            </linearGradient>
+        </defs>
+    </svg>
+
+    <!-- ===== About ===== -->
+    <section id="about" data-aos="fade-up">
+        <div class="container">
+            <h2>About Us</h2>
+            <p>At Tretize Royale Logistics LTD, we redefine logistics by offering seamless and secure freight services
+                across the globe.</p>
+        </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section id="services" data-aos="fade-up">
+        <h2>Our Services</h2>
+        <div class="service-grid">
+            <div class="service-card" role="article">
+                <h3>🚢 Ocean Freight</h3>
+                <p>Fast and cost-effective sea freight to any port.</p>
+            </div>
+            <div class="service-card" role="article">
+                <h3>✈️ Air Freight</h3>
+                <p>High-speed delivery for urgent cargo.</p>
+            </div>
+            <div class="service-card" role="article">
+                <h3>🚛 Land Transport</h3>
+                <p>Reliable trucking services across regions.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Why Us ===== -->
+    <section id="why-us" data-aos="fade-up">
+        <h2>Why Choose Us</h2>
+        <div class="why-grid">
+            <div class="why-card">
+                <h3>🌍 Global Reach</h3>
+                <p>Delivering worldwide with partners in 15+ countries.</p>
+            </div>
+            <div class="why-card">
+                <h3>⏱️ On-Time Delivery</h3>
+                <p>We ensure your goods arrive on schedule.</p>
+            </div>
+            <div class="why-card">
+                <h3>📦 Real-Time Tracking</h3>
+                <p>Stay updated with our tracking system.</p>
+            </div>
+            <div class="why-card">
+                <h3>💰 Affordable Rates</h3>
+                <p>Competitive pricing with quality & safety.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== How It Works ===== -->
+    <section id="how-it-works" data-aos="fade-up">
+        <h2>How It Works</h2>
+        <div class="process-steps">
+            <div class="step"><span>1️⃣</span>
+                <h4>Request a Quote</h4>
+            </div>
+            <div class="step"><span>2️⃣</span>
+                <h4>Pickup</h4>
+            </div>
+            <div class="step"><span>3️⃣</span>
+                <h4>Shipping</h4>
+            </div>
+            <div class="step"><span>4️⃣</span>
+                <h4>Delivery</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section id="faq" data-aos="fade-up">
+        <h2>FAQ</h2>
+        <div class="faq">
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">How can I track my shipment?<span
+                        class="icon">+</span></button>
+                <div class="faq-answer">
+                    <p>Use our system or WhatsApp support for real-time updates.</p>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question" aria-expanded="false">Do you handle customs clearance?<span
+                        class="icon">+</span></button>
+                <div class="faq-answer">
+                    <p>Yes, we manage all customs processes for you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section id="testimonials" data-aos="fade-up">
+        <h2>What Our Clients Say</h2>
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide testimonial-card">
+                    <p>"Tretize Royale Logistics delivered my cargo on time and in perfect condition. Excellent
+                        service!"</p>
+                    <h4>— Sarah Johnson</h4>
+                </div>
+                <div class="swiper-slide testimonial-card">
+                    <p>"Their tracking system kept me updated every step of the way. Very reliable partner."</p>
+                    <h4>— Michael Ade</h4>
+                </div>
+                <div class="swiper-slide testimonial-card">
+                    <p>"Affordable rates and top-notch professionalism. I’ll definitely use them again!"</p>
+                    <h4>— Amina Yusuf</h4>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next" aria-label="Next testimonial"></div>
+            <div class="swiper-button-prev" aria-label="Previous testimonial"></div>
+        </div>
+    </section>
+
+    <!-- ===== Tracking ===== -->
+    <section id="tracking" data-aos="fade-up">
+        <h2>Track Your Shipment</h2>
+        <p>Enter your tracking ID to check status:</p>
+        <form class="tracking-form" id="trackingForm">
+            <label for="trackingID">Tracking ID</label>
+            <input type="text" id="trackingID" placeholder="Enter Tracking ID" required />
+            <button type="submit">Track</button>
+        </form>
+        <div id="trackingResult" class="tracking-result" role="status" aria-live="polite"></div>
+    </section>
+
+    <!-- ===== Blog ===== -->
+    <section id="blog" data-aos="fade-up">
+        <h2>Latest Insights</h2>
+        <div class="blog-grid">
+            <div class="blog-card">
+                <h3>📦 5 Tips for Hassle-Free Shipping</h3>
+                <p>Make your shipping process smoother.</p>
+            </div>
+            <div class="blog-card">
+                <h3>🌍 The Future of African Logistics</h3>
+                <p>Discover how Africa is shaping logistics.</p>
+            </div>
+            <div class="blog-card">
+                <h3>⏱️ Why Time Matters in Logistics</h3>
+                <p>Timely deliveries impact global trade.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" data-aos="fade-up">
+        <h2>Contact Us</h2>
+        <form class="contact-form" id="contactForm">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" placeholder="John Doe" required />
+            <label for="email">Your Email</label>
+            <input type="email" id="email" placeholder="you@example.com" required />
+            <label for="message">Message</label>
+            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+        <div id="contactFeedback" class="form-feedback" role="alert"></div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer" role="contentinfo">
+        <p>&copy; 2025 Tretize Royale Logistics LTD. All rights reserved.</p>
+        <button id="backToTop" class="back-to-top">⬆ Back to Top</button>
+    </footer>
+
+    <!-- ===== JS Libraries ===== -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
